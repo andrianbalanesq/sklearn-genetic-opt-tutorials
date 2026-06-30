@@ -1,0 +1,69 @@
+{
+  "dataset": {
+    "train": [
+      900,
+      20
+    ],
+    "test": [
+      600,
+      20
+    ]
+  },
+  "baseline": {
+    "name": "baseline",
+    "accuracy": 0.8183,
+    "balanced_accuracy": 0.8184,
+    "roc_auc": 0.8976,
+    "params": {}
+  },
+  "randomized": {
+    "name": "random",
+    "accuracy": 0.8217,
+    "balanced_accuracy": 0.8219,
+    "roc_auc": 0.8939,
+    "params": {
+      "colsample_bytree": 0.979379,
+      "gamma": 0.171234,
+      "learning_rate": 0.028181,
+      "max_depth": 6,
+      "min_child_weight": 2,
+      "n_estimators": 141,
+      "subsample": 0.720076
+    },
+    "seconds": 9.8,
+    "best_params_": {
+      "colsample_bytree": 0.979379,
+      "gamma": 0.171234,
+      "learning_rate": 0.028181,
+      "max_depth": 6,
+      "min_child_weight": 2,
+      "n_estimators": 141,
+      "subsample": 0.720076
+    }
+  },
+  "genetic": {
+    "name": "ga",
+    "accuracy": 0.8383,
+    "balanced_accuracy": 0.8386,
+    "roc_auc": 0.9058,
+    "params": {
+      "n_estimators": 243,
+      "max_depth": 8,
+      "min_child_weight": 1,
+      "subsample": 0.807947737371103,
+      "colsample_bytree": 0.9721034719155099,
+      "learning_rate": 0.04372291337826974,
+      "gamma": 0.005113308474206107
+    },
+    "seconds": 152.4,
+    "best_params_": {
+      "n_estimators": 243,
+      "max_depth": 8,
+      "min_child_weight": 1,
+      "subsample": 0.807947737371103,
+      "colsample_bytree": 0.9721034719155099,
+      "learning_rate": 0.04372291337826974,
+      "gamma": 0.005113308474206107
+    }
+  }
+}
